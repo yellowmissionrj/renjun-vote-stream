@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YELLOWMISSIONRJ — Streaming & Voting Hub</title>
+  <title>YELLOWMISSIONRJ — Voting One-Click & Streaming Hub</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -11,9 +11,9 @@
       theme: {
         extend: {
           colors: {
-            brand: '#b68344',       // Cokelat karamel utama dari poster
-            brandDark: '#8c5e28',   // Cokelat karamel tua untuk gradasi/hover
-            creamBg: '#f6efe4',     // Latar krem lembut dari poster
+            brand: '#b68344',       // Cokelat karamel utama
+            brandDark: '#8c5e28',   // Cokelat karamel tua
+            creamBg: '#f6efe4',     // Latar krem lembut
             creamCard: '#fbf8f3',   // Warna kartu terang
             creamBorder: '#e5d8c5', // Garis tepi cokelat muda
           }
@@ -49,90 +49,66 @@
       <p class="text-sm text-white/90 mt-1">Pastikan akun voting sudah terisi penuh sebelum batas waktu reset harian pukul 22.00 WIB.</p>
     </section>
 
-    <!-- AKSES CEPAT / ONE-CLICK -->
+    <!-- AKSES CEPAT -->
     <section>
-      <h3 class="text-sm font-bold uppercase tracking-wider text-[#8a6c46] dark:text-[#bfa37e] mb-3">Akses Cepat (One-Click)</h3>
+      <div class="flex items-center gap-2 mb-3">
+        <span class="w-1 h-4 rounded-full bg-brand"></span>
+        <h3 class="text-sm font-bold tracking-tight">Akses cepat</h3>
+      </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-        <a href="#voting-section" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">🗳️</span>
-          <span class="font-bold text-sm">Vote Aplikasi</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Daftar Platform Vote</span>
+        <a href="#oneclick-section" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">🗳️</span>
+          <span class="font-bold text-xs sm:text-sm">Vote</span>
         </a>
 
-        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">🎧</span>
-          <span class="font-bold text-sm">Playlist Streaming</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Spotify & Apple Music</span>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">🎧</span>
+          <span class="font-bold text-xs sm:text-sm">Streaming</span>
         </a>
 
-        <a href="#todo-section" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">☑️</span>
-          <span class="font-bold text-sm">Today's To-Do</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Misi Harian</span>
+        <a href="#todo-section" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">☑️</span>
+          <span class="font-bold text-xs sm:text-sm">Today's To-Do</span>
         </a>
 
-        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">📖</span>
-          <span class="font-bold text-sm">Panduan Voting</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Tutorial Pemula</span>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">📻</span>
+          <span class="font-bold text-xs sm:text-sm">Request Radio</span>
         </a>
 
-        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">💿</span>
-          <span class="font-bold text-sm">Pre-Order Album</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Link Resmi & GO</span>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">📝</span>
+          <span class="font-bold text-xs sm:text-sm">Form shortcuts</span>
         </a>
 
-        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col gap-1 shadow-sm">
-          <span class="text-2xl">🙋</span>
-          <span class="font-bold text-sm">Apply Helper</span>
-          <span class="text-xs text-[#8a6c46] dark:text-[#a89276]">Gabung Tim</span>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
+          <span class="w-11 h-11 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] flex items-center justify-center text-xl">🙋</span>
+          <span class="font-bold text-xs sm:text-sm">Apply to Be a Helper</span>
         </a>
       </div>
     </section>
 
-    <!-- VOTING APLIKASI -->
-    <section id="voting-section" class="space-y-4">
-      <div class="flex items-center gap-2.5">
-        <span class="w-1 h-5 rounded-full bg-brand"></span>
-        <h3 class="text-lg font-extrabold tracking-tight">Voting aplikasi</h3>
-      </div>
-
-      <!-- Sub-bagian: Voting yang sedang buka -->
-      <div class="space-y-2">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-[#8a6c46] dark:text-[#bfa37e]">Voting yang sedang buka</h4>
-
-        <div class="p-6 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] text-center shadow-sm">
-          <div class="w-11 h-11 mx-auto mb-3 rounded-xl bg-[#efe3d1] dark:bg-[#33291f] text-brand flex items-center justify-center text-xl">
-            🗳️
-          </div>
-          <p class="font-bold text-sm">Belum ada voting yang buka</p>
-          <p class="text-xs text-[#8a6c46] dark:text-[#a89276] mt-1">Tombol akses cepat akan muncul di sini saat voting dibuka.</p>
+    <!-- VOTING ONE-CLICK -->
+    <section id="oneclick-section" class="space-y-5 pt-2 border-t border-creamBorder dark:border-[#382d22]">
+      <!-- Header One-Click -->
+      <div class="space-y-1">
+        <div class="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-widest text-brand">
+          <span class="w-2 h-2 rounded-full bg-brand"></span>
+          <span>ONECLICK</span>
         </div>
+        <h2 class="text-2xl font-extrabold tracking-tight">Voting one-click</h2>
+        <p class="text-xs sm:text-sm text-[#8a6c46] dark:text-[#a89276]">Akses cepat aplikasi voting dan voting SMS dalam satu tempat.</p>
       </div>
 
-      <!-- Sub-bagian: Akses cepat aplikasi -->
-      <div class="space-y-2.5 pt-1">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-[#8a6c46] dark:text-[#bfa37e]">Akses cepat aplikasi</h4>
+      <!-- Sub-bagian: Voting aplikasi -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <span class="w-1 h-5 rounded-full bg-brand"></span>
+          <h3 class="text-base font-extrabold tracking-tight">Voting aplikasi</h3>
+        </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-          <!-- CHOEAEDOL (Ganti href dengan link Play Store / App Store / web resmi) -->
-          <a href="LINK_CHOEAEDOL" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
-            <span class="w-11 h-11 rounded-full bg-rose-500 text-white font-extrabold text-sm flex items-center justify-center shadow-sm">CE</span>
-            <div>
-              <p class="font-bold text-sm leading-tight">CHOEAEDOL</p>
-              <p class="text-xs text-[#8a6c46] dark:text-[#a89276] mt-0.5">Daily & Charity Vote</p>
-            </div>
-          </a>
-
-          <!-- KDOL -->
-          <a href="LINK_KDOL" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] hover:border-brand transition flex flex-col items-center text-center gap-2 shadow-sm">
-            <span class="w-11 h-11 rounded-full bg-amber-500 text-white font-extrabold text-xs flex items-center justify-center shadow-sm">KDOL</span>
-            <div>
-              <p class="font-bold text-sm leading-tight">KDOL</p>
-              <p class="text-xs text-[#8a6c46] dark:text-[#a89276] mt-0.5">Idol Ranking Vote</p>
-            </div>
-          </a>
-
-          <!-- Giftifan -->
-          <a href="LINK_GIFTIFAN" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl
+        <!-- Voting yang sedang buka -->
+        <div class="space-y-2">
+          <h4 class="text-xs font-semibold text-[#8a6c46] dark:text-[#bfa37e]">Voting yang sedang buka</h4>
+          <div class="p-6 rounded-2xl bg-creamCard dark:bg-[#231c15] border border-creamBorder dark:border-[#382d22] text-center shadow-sm">
+            <div class="w-11 h-11 mx-auto mb-3 rounded-
